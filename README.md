@@ -4,7 +4,9 @@
 
 How to show a banner ad with the Google Mobile Ads SDK, in Java.
 
-<!-- shots -->
+| Test banner |
+| :---: |
+| <img src="docs/screenshots/banner.png" width="220" alt="Test banner"> |
 
 ## How it works
 
