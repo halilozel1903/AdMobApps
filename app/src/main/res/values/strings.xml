@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">AdMobApp</string>
+    <string name="banner_ad">Banner ad</string>
 </resources>
